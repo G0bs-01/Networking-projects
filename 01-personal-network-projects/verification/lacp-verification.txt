@@ -1,0 +1,39 @@
+S1#show ether sum
+Flags:  D - down        P - in port-channel
+        I - stand-alone s - suspended
+        H - Hot-standby (LACP only)
+        R - Layer3      S - Layer2
+        U - in use      f - failed to allocate aggregator
+        u - unsuitable for bundling
+        w - waiting to be aggregated
+        d - default port
+
+
+Number of channel-groups in use: 2
+Number of aggregators:           2
+
+Group  Port-channel  Protocol    Ports
+------+-------------+-----------+----------------------------------------------
+
+1      Po1(SU)           LACP   Fa0/1(P) Fa0/2(P) 
+2      Po2(SU)           LACP   Fa0/3(P) Fa0/4(P) 
+S1#sho int tr
+Port        Mode         Encapsulation  Status        Native vlan
+Po1         on           802.1q         trunking      1
+Po2         on           802.1q         trunking      1
+Gig0/1      on           802.1q         trunking      1
+
+Port        Vlans allowed on trunk
+Po1         10,20,50,99
+Po2         10,20,50,99
+Gig0/1      1-1005
+
+Port        Vlans allowed and active in management domain
+Po1         20,50,99
+Po2         20,50,99
+Gig0/1      1,20,50,99
+
+Port        Vlans in spanning tree forwarding state and not pruned
+Po1         50
+Po2         20,50,99
+Gig0/1      1,20,50,99

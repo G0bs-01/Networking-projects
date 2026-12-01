@@ -1,0 +1,5 @@
+SW1#sho ip osp ne
+
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+3.3.3.3           1   FULL/DR         00:00:36    4.4.4.2         GigabitEthernet0/2
